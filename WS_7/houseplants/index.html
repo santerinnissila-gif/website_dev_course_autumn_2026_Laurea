@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Santeri's Houseplants</title>
+    <!-- Bootstrap CSS (same version as in Workshop 6) -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <!-- My own CSS, loaded after Bootstrap so it can override it -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== HEADER: site name ===== -->
+    <header class="site-header">
+      <h1>Santeri's Houseplants</h1>
+      <p>Three tropical plants living in a Finnish home</p>
+    </header>
+
+    <!-- ===== NAVBAR: same on every page ===== -->
+    <nav class="navbar navbar-expand-lg navbar-light site-nav">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">My Houseplants</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="rubber-plant.html">Rubber plant</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="golden-pothos.html">Golden pothos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="tradescantia.html">Tradescantia</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="sources.html">Sources</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container my-4">
+      <!-- ===== CAROUSEL: slideshow of my plants ===== -->
+      <!-- The column limits the width, so the tall photos do not get huge -->
+      <div class="row">
+        <div class="col-12 col-md-8 col-lg-6 mx-auto">
+          <div
+            id="plantCarousel"
+            class="carousel slide plant-carousel"
+            data-bs-ride="carousel"
+          >
+            <!-- Small lines at the bottom: one for each slide -->
+            <div class="carousel-indicators">
+              <button
+                type="button"
+                data-bs-target="#plantCarousel"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="Slide 1"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#plantCarousel"
+                data-bs-slide-to="1"
+                aria-label="Slide 2"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#plantCarousel"
+                data-bs-slide-to="2"
+                aria-label="Slide 3"
+              ></button>
+            </div>
+
+            <!-- The slides. Each slide is a link to that plant's page -->
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <a href="rubber-plant.html">
+                  <img
+                    src="images/rubber-plant.jpg"
+                    class="d-block w-100"
+                    alt="My rubber plant with large dark green leaves"
+                  />
+                  <div class="carousel-caption">
+                    <h2>Rubber plant</h2>
+                    <p>Click to read more</p>
+                  </div>
+                </a>
+              </div>
+              <div class="carousel-item">
+                <a href="golden-pothos.html">
+                  <img
+                    src="images/golden-pothos.jpg"
+                    class="d-block w-100"
+                    alt="My golden pothos with trailing yellow-green vines"
+                  />
+                  <div class="carousel-caption">
+                    <h2>Golden pothos</h2>
+                    <p>Click to read more</p>
+                  </div>
+                </a>
+              </div>
+              <div class="carousel-item">
+                <a href="tradescantia.html">
+                  <img
+                    src="images/tradescantia.jpg"
+                    class="d-block w-100"
+                    alt="My tradescantia with green and purple trailing stems"
+                  />
+                  <div class="carousel-caption">
+                    <h2>Tradescantia</h2>
+                    <p>Click to read more</p>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <!-- Previous and next arrows -->
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#plantCarousel"
+              data-bs-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#plantCarousel"
+              data-bs-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== ABOUT: purpose of the site ===== -->
+      <section class="info-box mt-4">
+        <h2 class="mt-0">About this site</h2>
+        <p>
+          Welcome! This site presents three houseplants that live in my home in
+          Finland: a rubber plant, a golden pothos and a tradescantia. All the
+          photos are my own.
+        </p>
+        <p>
+          Each plant page tells you what the plant is, where it grows in the
+          wild and how to take care of it in a Finnish home. All three plants
+          come from warm, tropical areas, while Finnish winters are dark and
+          indoor air is often dry during the heating season. The care tips take
+          this into account.
+        </p>
+        <p class="mb-0">
+          Click a photo in the slideshow, a plant below or a link in the menu to
+          open a plant page.
+        </p>
+      </section>
+
+      <!-- ===== WINTER TIP: Bootstrap alert ===== -->
+      <div class="alert alert-success" role="alert">
+        <h2 class="alert-heading h4">Winter tip for Finnish homes</h2>
+        <p>
+          Houseplants need about 12 hours of light a day. In the dark winter
+          months, an LED grow light helps a lot.
+        </p>
+        <hr />
+        <p class="mb-0">
+          Keep plants away from radiators and cold draughts, and move them out
+          of the way when you air the room.
+        </p>
+      </div>
+
+      <!-- ===== PLANT CARDS: three columns, stacked on phones ===== -->
+      <section>
+        <h2>Meet the plants</h2>
+        <div class="row g-4">
+          <div class="col-md-4 col-12">
+            <div class="card plant-card h-100">
+              <img
+                src="images/rubber-plant.jpg"
+                class="card-img-top"
+                alt="Rubber plant in a clay pot"
+              />
+              <div class="card-body">
+                <h3 class="card-title">Rubber plant</h3>
+                <p class="card-text">A sturdy tree with big, glossy leaves.</p>
+                <a href="rubber-plant.html" class="btn btn-plant">Read more</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 col-12">
+            <div class="card plant-card h-100">
+              <img
+                src="images/golden-pothos.jpg"
+                class="card-img-top"
+                alt="Golden pothos in a white pot"
+              />
+              <div class="card-body">
+                <h3 class="card-title">Golden pothos</h3>
+                <p class="card-text">
+                  An easy trailing vine with yellow-splashed leaves.
+                </p>
+                <a href="golden-pothos.html" class="btn btn-plant">Read more</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 col-12">
+            <div class="card plant-card h-100">
+              <img
+                src="images/tradescantia.jpg"
+                class="card-img-top"
+                alt="Tradescantia in a white pot"
+              />
+              <div class="card-body">
+                <h3 class="card-title">Tradescantia</h3>
+                <p class="card-text">
+                  A trailing plant with purple-backed leaves.
+                </p>
+                <a href="tradescantia.html" class="btn btn-plant">Read more</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== COMPARISON TABLE ===== -->
+      <section>
+        <h2>Quick comparison</h2>
+        <table>
+          <tr>
+            <th>Plant</th>
+            <th>Light</th>
+            <th>Watering</th>
+            <th>Toxic to pets?</th>
+          </tr>
+          <tr>
+            <td>Rubber plant</td>
+            <td>Bright, indirect light</td>
+            <td>Let the soil dry slightly between waterings</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <td>Golden pothos</td>
+            <td>Bright, indirect light, also copes with shade</td>
+            <td>Let the soil dry between waterings</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <td>Tradescantia</td>
+            <td>Bright, indirect light</td>
+            <td>Water when the top of the soil is dry</td>
+            <td>Yes, can irritate skin</td>
+          </tr>
+        </table>
+      </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <p>&copy; 2026 Santeri &middot; All photos are my own</p>
+    </footer>
+
+    <!-- Bootstrap JavaScript: makes the carousel and the phone menu work -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
